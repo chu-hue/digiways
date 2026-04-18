@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    
+    <!-- Hexagon shape -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M60,20 L85,35 L85,65 L60,80 L35,65 L35,35 Z" />
+    
+</vector>

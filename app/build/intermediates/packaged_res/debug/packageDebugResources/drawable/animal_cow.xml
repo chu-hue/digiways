@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    
+    <!-- Cow body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,50 Q20,35 35,35 Q85,35 85,50 Q85,75 70,75 Q35,75 20,50 Z" />
+    
+    <!-- Cow head -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,35 Q35,20 50,20 Q65,20 65,35 Q65,50 50,50 Q35,50 35,35 Z" />
+    
+    <!-- Cow spots -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M45,40 Q45,37 48,37 Q51,37 51,40 Q51,43 48,43 Q45,43 45,40 Z" />
+    
+    <path
+        android:fillColor="#212121"
+        android:pathData="M60,55 Q60,52 63,52 Q66,52 66,55 Q66,58 63,58 Q60,58 60,55 Z" />
+    
+    <path
+        android:fillColor="#212121"
+        android:pathData="M30,60 Q30,57 33,57 Q36,57 36,60 Q36,63 33,63 Q30,63 30,60 Z" />
+    
+    <!-- Cow ears -->
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M35,25 Q30,20 30,30 Q35,35 40,30 Z" />
+    
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M65,25 Q70,20 70,30 Q65,35 60,30 Z" />
+    
+    <!-- Cow eyes -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M42,28 Q42,25 45,25 Q48,25 48,28 Q48,31 45,31 Q42,31 42,28 Z" />
+    
+    <path
+        android:fillColor="#212121"
+        android:pathData="M52,28 Q52,25 55,25 Q58,25 58,28 Q58,31 55,31 Q52,31 52,28 Z" />
+    
+    <!-- Cow nose -->
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M47,38 Q47,35 50,35 Q53,35 53,38 Q53,41 50,41 Q47,41 47,38 Z" />
+    
+    <!-- Cow legs -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M30,75 Q30,72 33,72 Q36,72 36,75 Q36,85 33,85 Q30,85 30,75 Z" />
+    
+    <path
+        android:fillColor="#212121"
+        android:pathData="M45,75 Q45,72 48,72 Q51,72 51,75 Q51,85 48,85 Q45,85 45,75 Z" />
+    
+    <path
+        android:fillColor="#212121"
+        android:pathData="M55,75 Q55,72 58,72 Q61,72 61,75 Q61,85 58,85 Q55,85 55,75 Z" />
+    
+    <path
+        android:fillColor="#212121"
+        android:pathData="M70,75 Q70,72 73,72 Q76,72 76,75 Q76,85 73,85 Q70,85 70,75 Z" />
+    
+</vector>

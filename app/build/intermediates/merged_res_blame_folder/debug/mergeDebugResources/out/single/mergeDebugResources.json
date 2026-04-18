@@ -1,0 +1,498 @@
+[
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_shape_circle.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\shape_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_ic_rewards.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\ic_rewards.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_mini_color_purple.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\mini_color_purple.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_card_assessment_background.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\card_assessment_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_cat.png.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\cat.png"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_animal_bird.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\animal_bird.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_color_option_orange.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\color_option_orange.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_shape_rectangle.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\shape_rectangle.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_ic_shapes.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\ic_shapes.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_mini_color_blue.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\mini_color_blue.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_shape_star_outline.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\shape_star_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_animal_dog.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\animal_dog.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_ic_animals.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\ic_animals.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_img.png.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\img.png"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_color_option_red_correct.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\color_option_red_correct.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_card_colors_background.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\card_colors_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_input_background.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\input_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_ic_heart_filled.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\ic_heart_filled.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_card_rewards_background.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\card_rewards_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\ic_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_hand.jpg.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\hand.jpg"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_start_button_background.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\start_button_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_ic_launcher_background_new.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\ic_launcher_background_new.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_color_option_brown.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\color_option_brown.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_logo.png.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\logo.png"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_cow.png.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\cow.png"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_color_option_yellow.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\color_option_yellow.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_snake.png.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\snake.png"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_animal_cow.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\animal_cow.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\layout_activity_shapes.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\layout\\activity_shapes.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_ic_assessment.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\ic_assessment.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\layout-land_activity_assessment.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\layout-land\\activity_assessment.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_splash_logo.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\splash_logo.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\layout_activity_color_choice.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\layout\\activity_color_choice.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_shape_hexagon.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\shape_hexagon.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_animal_cat.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\animal_cat.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_shape_heart_outline.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\shape_heart_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\layout_activity_assessment.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\layout\\activity_assessment.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_card_settings_background.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\card_settings_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_shape_background.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\shape_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_dog.png.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\dog.png"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_color_option_default.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\color_option_default.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_mini_shape_square.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\mini_shape_square.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\anim_slide_up.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\anim\\slide_up.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_animal_penguin.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\animal_penguin.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_color_option_green.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\color_option_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_shape_option_background.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\shape_option_background.xml"
+    },
+    {
+        "merged": "com.autismlearning.app-debug-4:/drawable_shape_oval_outline.xml.flat",
+        "source": "com.autismlearning.app-main-6:/drawable/shape_oval_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_assessment_animals_background.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\assessment_animals_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_shape_oval.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\shape_oval.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_color_option_white.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\color_option_white.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_shape_pentagon_outline.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\shape_pentagon_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_card_animals_background.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\card_animals_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_shape_square.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\shape_square.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_shape_star.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\shape_star.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_card_shapes_background.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\card_shapes_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_assessment_shapes_background.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\assessment_shapes_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_shape_oval_outline.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\shape_oval_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_mini_color_green.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\mini_color_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_ic_star_outline.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\ic_star_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_animal_lion.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\animal_lion.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_shape_heart.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\shape_heart.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_fish.png.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\fish.png"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_mini_shape_triangle.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\mini_shape_triangle.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\layout_activity_welcome.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\layout\\activity_welcome.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_mini_shape_circle.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\mini_shape_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\mipmap-mdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\mipmap-mdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_ic_gear.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\ic_gear.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_color_option_correct.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\color_option_correct.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_shape_pentagon.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\shape_pentagon.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_color_option_red.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\color_option_red.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_mini_color_yellow.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\mini_color_yellow.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\layout_activity_animals.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\layout\\activity_animals.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_ic_launcher_foreground_logo.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\ic_launcher_foreground_logo.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_horse.png.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\horse.png"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_animal_snake.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\animal_snake.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_shape_triangle_outline.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\shape_triangle_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\anim_scale_up.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\anim\\scale_up.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_ic_friendly_face.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\ic_friendly_face.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_shape_square_outline.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\shape_square_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\layout_activity_rewards.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\layout\\activity_rewards.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_shape_hexagon_outline.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\shape_hexagon_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_clear_button_background.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\clear_button_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_question_card_background.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\question_card_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_shape_diamond.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\shape_diamond.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\layout_activity_settings.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_assessment_colors_background.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\assessment_colors_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_question_background.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\question_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_color_option_purple.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\color_option_purple.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_lion.png.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\lion.png"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_zebra.png.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\zebra.png"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_color_option_black.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\color_option_black.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_color_option_pink.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\color_option_pink.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_ic_animal_face.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\ic_animal_face.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_penguin.png.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\penguin.png"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_shape_triangle.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\shape_triangle.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_color_option_red_incorrect.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\color_option_red_incorrect.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_animal_horse.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\animal_horse.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_bird.png.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\bird.png"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\mipmap-mdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\mipmap-mdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\anim_fade_in.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\anim\\fade_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_shape_rectangle_outline.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\shape_rectangle_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_animal_zebra.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\animal_zebra.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_bg.jpg.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\bg.jpg"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_shape_circle_outline.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\shape_circle_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_color_option_incorrect.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\color_option_incorrect.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_ic_launcher_foreground_new.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\ic_launcher_foreground_new.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_animal_fish.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\animal_fish.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_ic_settings.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\ic_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_mini_color_red.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\mini_color_red.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_shape_diamond_outline.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\shape_diamond_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_download.jpg.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\download.jpg"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_color_option_blue.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\color_option_blue.xml"
+    },
+    {
+        "merged": "com.autismlearning.app-debug-4:/drawable_shape_oval.xml.flat",
+        "source": "com.autismlearning.app-main-6:/drawable/shape_oval.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\layout-land_activity_color_choice.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\layout-land\\activity_color_choice.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_ic_colors.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\ic_colors.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-debug-4:\\drawable_welcome_card_background.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.6\\com.autismlearning.app-main-6:\\drawable\\welcome_card_background.xml"
+    }
+]

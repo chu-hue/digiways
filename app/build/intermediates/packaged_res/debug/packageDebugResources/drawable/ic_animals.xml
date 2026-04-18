@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="@color/text_primary">
+    
+    <!-- Dog head silhouette -->
+    <path
+        android:fillColor="@color/text_primary"
+        android:pathData="M12,2C8.5,2 6,4.5 6,8C6,8.5 6.1,9 6.2,9.5L4.5,11.2C4.2,11.5 4.2,12 4.5,12.3L5.7,13.5C6,13.8 6.5,13.8 6.8,13.5L8.5,11.8C9.5,12.5 10.7,13 12,13C13.3,13 14.5,12.5 15.5,11.8L17.2,13.5C17.5,13.8 18,13.8 18.3,13.5L19.5,12.3C19.8,12 19.8,11.5 19.5,11.2L17.8,9.5C17.9,9 18,8.5 18,8C18,4.5 15.5,2 12,2ZM10,7C10.6,7 11,7.4 11,8C11,8.6 10.6,9 10,9C9.4,9 9,8.6 9,8C9,7.4 9.4,7 10,7ZM14,7C14.6,7 15,7.4 15,8C15,8.6 14.6,9 14,9C13.4,9 13,8.6 13,8C13,7.4 13.4,7 14,7ZM12,10.5C11.2,10.5 10.5,9.8 10.5,9C10.5,9.3 10.7,9.5 11,9.5L13,9.5C13.3,9.5 13.5,9.3 13.5,9C13.5,9.8 12.8,10.5 12,10.5Z" />
+    
+    <!-- Small paw prints -->
+    <path
+        android:fillColor="@color/text_primary"
+        android:pathData="M3,16C3.6,16 4,16.4 4,17C4,17.6 3.6,18 3,18C2.4,18 2,17.6 2,17C2,16.4 2.4,16 3,16Z" />
+    <path
+        android:fillColor="@color/text_primary"
+        android:pathData="M21,16C21.6,16 22,16.4 22,17C22,17.6 21.6,18 21,18C20.4,18 20,17.6 20,17C20,16.4 20.4,16 21,16Z" />
+    <path
+        android:fillColor="@color/text_primary"
+        android:pathData="M5,20C5.6,20 6,20.4 6,21C6,21.6 5.6,22 5,22C4.4,22 4,21.6 4,21C4,20.4 4.4,20 5,20Z" />
+    <path
+        android:fillColor="@color/text_primary"
+        android:pathData="M19,20C19.6,20 20,20.4 20,21C20,21.6 19.6,22 19,22C18.4,22 18,21.6 18,21C18,20.4 18.4,20 19,20Z" />
+</vector>

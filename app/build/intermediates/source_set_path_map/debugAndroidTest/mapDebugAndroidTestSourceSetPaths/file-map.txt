@@ -1,0 +1,6 @@
+com.autismlearning.app.test.app-androidTest-0 C:\Digiways\app\build\generated\res\resValues\androidTest\debug
+com.autismlearning.app.test.app-mergeDebugAndroidTestResources-1 C:\Digiways\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.autismlearning.app.test.app-mergeDebugAndroidTestResources-2 C:\Digiways\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.autismlearning.app.test.app-debugAndroidTest-3 C:\Digiways\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
+com.autismlearning.app.test.app-core-1.5.0-4 C:\Users\ACER\.gradle\caches\transforms-4\0875b19f789d37faa8be88de1b0b4986\transformed\core-1.5.0\res
+com.autismlearning.app.test.app-annotation-experimental-1.3.0-5 C:\Users\ACER\.gradle\caches\transforms-4\c2f44a887f7079cec2021c15ad056377\transformed\annotation-experimental-1.3.0\res

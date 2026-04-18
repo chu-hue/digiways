@@ -1,0 +1,98 @@
+<resources>
+    <string name="app_name">Digiways</string>
+    <string name="splash_tagline">Learning Together, Growing Together</string>
+    
+    <!-- Welcome Screen -->
+    <string name="welcome_title">Welcome!</string>
+    <string name="welcome_subtitle">Let\'s start your learning adventure together</string>
+    <string name="whats_your_name">What\'s your name?</string>
+    <string name="enter_name_hint">Type your name here</string>
+    <string name="name_helper_text">This helps us personalize your learning experience</string>
+    <string name="start_learning">Start Learning</string>
+    <string name="clear">Clear</string>
+    <string name="welcome_message">Hello %1$s! Let\'s start learning!</string>
+    
+    <!-- Home Dashboard -->
+    <string name="learn_shapes">Learn Shapes</string>
+    <string name="learn_colors">Learn Colors</string>
+    <string name="learn_animals">Reading Animals</string>
+    <string name="assessment">Assessment</string>
+    <string name="rewards">Rewards</string>
+    <string name="settings">Settings</string>
+    <string name="overall_progress">Overall Progress</string>
+    
+    <!-- Shapes -->
+    <string name="circle">Circle</string>
+    <string name="square">Square</string>
+    <string name="triangle">Triangle</string>
+    <string name="rectangle">Rectangle</string>
+    <string name="oval">Oval</string>
+    <string name="star">Star</string>
+    <string name="heart">Heart</string>
+    <string name="diamond">Diamond</string>
+    <string name="hexagon">Hexagon</string>
+    <string name="pentagon">Pentagon</string>
+    <string name="find_the_shape">Find the %1$s</string>
+    
+    <!-- Colors -->
+    <string name="red">Red</string>
+    <string name="blue">Blue</string>
+    <string name="yellow">Yellow</string>
+    <string name="green">Green</string>
+    <string name="orange">Orange</string>
+    <string name="purple">Purple</string>
+    <string name="black">Black</string>
+    <string name="white">White</string>
+    <string name="pink">Pink</string>
+    <string name="brown">Brown</string>
+    <string name="find_the_color">Find the %1$s color</string>
+    
+    <!-- Animals -->
+    <string name="dog">Dog</string>
+    <string name="cat">Cat</string>
+    <string name="fish">Fish</string>
+    <string name="zebra">Zebra</string>
+    <string name="horse">Horse</string>
+    <string name="lion">Lion</string>
+    <string name="penguin">Penguin</string>
+    <string name="snake">Snake</string>
+    <string name="bird">Bird</string>
+    <string name="cow">Cow</string>
+    <string name="find_the_animal">Find the %1$s</string>
+    
+    <!-- Feedback -->
+    <string name="good_job">Good job!</string>
+    <string name="try_again">Try again</string>
+    <string name="try_again_choice">Try again! Look for the right color.</string>
+    <string name="game_complete">Game Complete!</string>
+    <string name="final_score">You got %1$d out of %2$d correct!</string>
+    
+    <!-- Assessment -->
+    <string name="choose_assessment_topic">Choose Assessment Topic</string>
+    <string name="shapes_assessment">Shapes Assessment</string>
+    <string name="colors_assessment">Colors Assessment</string>
+    <string name="animals_assessment">Animals Reading Assessment</string>
+    <string name="assessment_complete">Assessment Complete!</string>
+    <string name="topic_unlocked">New topic unlocked!</string>
+    <string name="keep_practicing">Keep practicing to unlock the next topic</string>
+    <string name="read_and_find">Read and find: %1$s</string>
+    <string name="assessment_locked">Complete all learning activities first!</string>
+    
+    <!-- Rewards -->
+    <string name="rewards_title">Your Rewards</string>
+    <string name="topic_progress">Topic Progress</string>
+    <string name="achievements">Achievements</string>
+    
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="sound_enabled">Sound Effects</string>
+    <string name="background_music">Background Music</string>
+    <string name="change_user">Change User</string>
+    <string name="reset_progress">Reset Progress</string>
+    <string name="reset_progress_description">This will delete all learning progress and start over</string>
+    
+    <!-- Navigation -->
+    <string name="next">Next</string>
+    <string name="back">Back</string>
+    <string name="home">Home</string>
+</resources>

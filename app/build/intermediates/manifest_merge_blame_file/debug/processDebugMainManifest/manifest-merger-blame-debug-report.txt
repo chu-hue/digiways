@@ -1,0 +1,231 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.autismlearning.app"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="33" />
+10
+11    <permission
+11-->[androidx.core:core:1.10.1] C:\Users\ACER\.gradle\caches\transforms-4\b1d7f86f9c97e75e9d7611aff0c0660c\transformed\core-1.10.1\AndroidManifest.xml:22:5-24:47
+12        android:name="com.autismlearning.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+12-->[androidx.core:core:1.10.1] C:\Users\ACER\.gradle\caches\transforms-4\b1d7f86f9c97e75e9d7611aff0c0660c\transformed\core-1.10.1\AndroidManifest.xml:23:9-81
+13        android:protectionLevel="signature" />
+13-->[androidx.core:core:1.10.1] C:\Users\ACER\.gradle\caches\transforms-4\b1d7f86f9c97e75e9d7611aff0c0660c\transformed\core-1.10.1\AndroidManifest.xml:24:9-44
+14
+15    <uses-permission android:name="com.autismlearning.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+15-->[androidx.core:core:1.10.1] C:\Users\ACER\.gradle\caches\transforms-4\b1d7f86f9c97e75e9d7611aff0c0660c\transformed\core-1.10.1\AndroidManifest.xml:26:5-97
+15-->[androidx.core:core:1.10.1] C:\Users\ACER\.gradle\caches\transforms-4\b1d7f86f9c97e75e9d7611aff0c0660c\transformed\core-1.10.1\AndroidManifest.xml:26:22-94
+16
+17    <application
+17-->C:\Digiways\app\src\main\AndroidManifest.xml:5:5-76:19
+18        android:allowBackup="true"
+18-->C:\Digiways\app\src\main\AndroidManifest.xml:6:9-35
+19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+19-->[androidx.core:core:1.10.1] C:\Users\ACER\.gradle\caches\transforms-4\b1d7f86f9c97e75e9d7611aff0c0660c\transformed\core-1.10.1\AndroidManifest.xml:28:18-86
+20        android:dataExtractionRules="@xml/data_extraction_rules"
+20-->C:\Digiways\app\src\main\AndroidManifest.xml:7:9-65
+21        android:debuggable="true"
+22        android:extractNativeLibs="true"
+23        android:fullBackupContent="@xml/backup_rules"
+23-->C:\Digiways\app\src\main\AndroidManifest.xml:8:9-54
+24        android:icon="@mipmap/ic_launcher"
+24-->C:\Digiways\app\src\main\AndroidManifest.xml:9:9-43
+25        android:label="@string/app_name"
+25-->C:\Digiways\app\src\main\AndroidManifest.xml:10:9-41
+26        android:roundIcon="@mipmap/ic_launcher_round"
+26-->C:\Digiways\app\src\main\AndroidManifest.xml:11:9-54
+27        android:supportsRtl="true"
+27-->C:\Digiways\app\src\main\AndroidManifest.xml:12:9-35
+28        android:testOnly="true"
+29        android:theme="@style/Theme.AutismLearningApp" >
+29-->C:\Digiways\app\src\main\AndroidManifest.xml:13:9-55
+30        <activity
+30-->C:\Digiways\app\src\main\AndroidManifest.xml:16:9-25:20
+31            android:name="com.autismlearning.app.activities.SplashActivity"
+31-->C:\Digiways\app\src\main\AndroidManifest.xml:17:13-54
+32            android:exported="true"
+32-->C:\Digiways\app\src\main\AndroidManifest.xml:18:13-36
+33            android:screenOrientation="unspecified"
+33-->C:\Digiways\app\src\main\AndroidManifest.xml:19:13-52
+34            android:theme="@style/Theme.AutismLearningApp.Splash" >
+34-->C:\Digiways\app\src\main\AndroidManifest.xml:20:13-66
+35            <intent-filter>
+35-->C:\Digiways\app\src\main\AndroidManifest.xml:21:13-24:29
+36                <action android:name="android.intent.action.MAIN" />
+36-->C:\Digiways\app\src\main\AndroidManifest.xml:22:17-69
+36-->C:\Digiways\app\src\main\AndroidManifest.xml:22:25-66
+37
+38                <category android:name="android.intent.category.LAUNCHER" />
+38-->C:\Digiways\app\src\main\AndroidManifest.xml:23:17-77
+38-->C:\Digiways\app\src\main\AndroidManifest.xml:23:27-74
+39            </intent-filter>
+40        </activity>
+41        <activity
+41-->C:\Digiways\app\src\main\AndroidManifest.xml:27:9-32:74
+42            android:name="com.autismlearning.app.activities.WelcomeActivity"
+42-->C:\Digiways\app\src\main\AndroidManifest.xml:28:13-55
+43            android:configChanges="orientation|screenSize|keyboardHidden"
+43-->C:\Digiways\app\src\main\AndroidManifest.xml:31:13-74
+44            android:exported="false"
+44-->C:\Digiways\app\src\main\AndroidManifest.xml:29:13-37
+45            android:screenOrientation="unspecified"
+45-->C:\Digiways\app\src\main\AndroidManifest.xml:30:13-52
+46            android:theme="@style/Theme.AutismLearningApp.NoActionBar" />
+46-->C:\Digiways\app\src\main\AndroidManifest.xml:32:13-71
+47        <activity
+47-->C:\Digiways\app\src\main\AndroidManifest.xml:34:9-39:74
+48            android:name="com.autismlearning.app.MainActivity"
+48-->C:\Digiways\app\src\main\AndroidManifest.xml:35:13-41
+49            android:configChanges="orientation|screenSize|keyboardHidden"
+49-->C:\Digiways\app\src\main\AndroidManifest.xml:38:13-74
+50            android:exported="false"
+50-->C:\Digiways\app\src\main\AndroidManifest.xml:36:13-37
+51            android:screenOrientation="unspecified"
+51-->C:\Digiways\app\src\main\AndroidManifest.xml:37:13-52
+52            android:theme="@style/Theme.AutismLearningApp.NoActionBar" />
+52-->C:\Digiways\app\src\main\AndroidManifest.xml:39:13-71
+53        <activity
+53-->C:\Digiways\app\src\main\AndroidManifest.xml:41:9-45:74
+54            android:name="com.autismlearning.app.activities.ShapesActivity"
+54-->C:\Digiways\app\src\main\AndroidManifest.xml:42:13-54
+55            android:configChanges="orientation|screenSize|keyboardHidden"
+55-->C:\Digiways\app\src\main\AndroidManifest.xml:44:13-74
+56            android:screenOrientation="unspecified"
+56-->C:\Digiways\app\src\main\AndroidManifest.xml:43:13-52
+57            android:theme="@style/Theme.AutismLearningApp.NoActionBar" />
+57-->C:\Digiways\app\src\main\AndroidManifest.xml:45:13-71
+58        <activity
+58-->C:\Digiways\app\src\main\AndroidManifest.xml:47:9-51:74
+59            android:name="com.autismlearning.app.activities.ColorChoiceActivity"
+59-->C:\Digiways\app\src\main\AndroidManifest.xml:48:13-59
+60            android:configChanges="orientation|screenSize|keyboardHidden"
+60-->C:\Digiways\app\src\main\AndroidManifest.xml:50:13-74
+61            android:screenOrientation="unspecified"
+61-->C:\Digiways\app\src\main\AndroidManifest.xml:49:13-52
+62            android:theme="@style/Theme.AutismLearningApp.NoActionBar" />
+62-->C:\Digiways\app\src\main\AndroidManifest.xml:51:13-71
+63        <activity
+63-->C:\Digiways\app\src\main\AndroidManifest.xml:53:9-57:74
+64            android:name="com.autismlearning.app.activities.AnimalsActivity"
+64-->C:\Digiways\app\src\main\AndroidManifest.xml:54:13-55
+65            android:configChanges="orientation|screenSize|keyboardHidden"
+65-->C:\Digiways\app\src\main\AndroidManifest.xml:56:13-74
+66            android:screenOrientation="unspecified"
+66-->C:\Digiways\app\src\main\AndroidManifest.xml:55:13-52
+67            android:theme="@style/Theme.AutismLearningApp.NoActionBar" />
+67-->C:\Digiways\app\src\main\AndroidManifest.xml:57:13-71
+68        <activity
+68-->C:\Digiways\app\src\main\AndroidManifest.xml:59:9-63:74
+69            android:name="com.autismlearning.app.activities.AssessmentActivity"
+69-->C:\Digiways\app\src\main\AndroidManifest.xml:60:13-58
+70            android:configChanges="orientation|screenSize|keyboardHidden"
+70-->C:\Digiways\app\src\main\AndroidManifest.xml:62:13-74
+71            android:screenOrientation="unspecified"
+71-->C:\Digiways\app\src\main\AndroidManifest.xml:61:13-52
+72            android:theme="@style/Theme.AutismLearningApp.NoActionBar" />
+72-->C:\Digiways\app\src\main\AndroidManifest.xml:63:13-71
+73        <activity
+73-->C:\Digiways\app\src\main\AndroidManifest.xml:65:9-69:74
+74            android:name="com.autismlearning.app.activities.RewardsActivity"
+74-->C:\Digiways\app\src\main\AndroidManifest.xml:66:13-55
+75            android:configChanges="orientation|screenSize|keyboardHidden"
+75-->C:\Digiways\app\src\main\AndroidManifest.xml:68:13-74
+76            android:screenOrientation="unspecified"
+76-->C:\Digiways\app\src\main\AndroidManifest.xml:67:13-52
+77            android:theme="@style/Theme.AutismLearningApp.NoActionBar" />
+77-->C:\Digiways\app\src\main\AndroidManifest.xml:69:13-71
+78        <activity
+78-->C:\Digiways\app\src\main\AndroidManifest.xml:71:9-75:74
+79            android:name="com.autismlearning.app.activities.SettingsActivity"
+79-->C:\Digiways\app\src\main\AndroidManifest.xml:72:13-56
+80            android:configChanges="orientation|screenSize|keyboardHidden"
+80-->C:\Digiways\app\src\main\AndroidManifest.xml:74:13-74
+81            android:screenOrientation="unspecified"
+81-->C:\Digiways\app\src\main\AndroidManifest.xml:73:13-52
+82            android:theme="@style/Theme.AutismLearningApp.NoActionBar" />
+82-->C:\Digiways\app\src\main\AndroidManifest.xml:75:13-71
+83
+84        <provider
+84-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ACER\.gradle\caches\transforms-4\286455a929738f0e681127fd1be29461\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+85            android:name="androidx.startup.InitializationProvider"
+85-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ACER\.gradle\caches\transforms-4\286455a929738f0e681127fd1be29461\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+86            android:authorities="com.autismlearning.app.androidx-startup"
+86-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ACER\.gradle\caches\transforms-4\286455a929738f0e681127fd1be29461\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+87            android:exported="false" >
+87-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ACER\.gradle\caches\transforms-4\286455a929738f0e681127fd1be29461\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+88            <meta-data
+88-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ACER\.gradle\caches\transforms-4\286455a929738f0e681127fd1be29461\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+89                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+89-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ACER\.gradle\caches\transforms-4\286455a929738f0e681127fd1be29461\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+90                android:value="androidx.startup" />
+90-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ACER\.gradle\caches\transforms-4\286455a929738f0e681127fd1be29461\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+91            <meta-data
+91-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\ACER\.gradle\caches\transforms-4\bdfdc7f16108b3e5aa159924c72e0f21\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+92                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+92-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\ACER\.gradle\caches\transforms-4\bdfdc7f16108b3e5aa159924c72e0f21\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+93                android:value="androidx.startup" />
+93-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\ACER\.gradle\caches\transforms-4\bdfdc7f16108b3e5aa159924c72e0f21\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+94            <meta-data
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-4\64210167c87b8e8763909e164cd2dbd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+95                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+95-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-4\64210167c87b8e8763909e164cd2dbd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+96                android:value="androidx.startup" />
+96-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-4\64210167c87b8e8763909e164cd2dbd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+97        </provider>
+98
+99        <uses-library
+99-->[androidx.window:window:1.0.0] C:\Users\ACER\.gradle\caches\transforms-4\a944e1409ff2871efc5c038dc0d8b11a\transformed\window-1.0.0\AndroidManifest.xml:25:9-27:40
+100            android:name="androidx.window.extensions"
+100-->[androidx.window:window:1.0.0] C:\Users\ACER\.gradle\caches\transforms-4\a944e1409ff2871efc5c038dc0d8b11a\transformed\window-1.0.0\AndroidManifest.xml:26:13-54
+101            android:required="false" />
+101-->[androidx.window:window:1.0.0] C:\Users\ACER\.gradle\caches\transforms-4\a944e1409ff2871efc5c038dc0d8b11a\transformed\window-1.0.0\AndroidManifest.xml:27:13-37
+102        <uses-library
+102-->[androidx.window:window:1.0.0] C:\Users\ACER\.gradle\caches\transforms-4\a944e1409ff2871efc5c038dc0d8b11a\transformed\window-1.0.0\AndroidManifest.xml:28:9-30:40
+103            android:name="androidx.window.sidecar"
+103-->[androidx.window:window:1.0.0] C:\Users\ACER\.gradle\caches\transforms-4\a944e1409ff2871efc5c038dc0d8b11a\transformed\window-1.0.0\AndroidManifest.xml:29:13-51
+104            android:required="false" />
+104-->[androidx.window:window:1.0.0] C:\Users\ACER\.gradle\caches\transforms-4\a944e1409ff2871efc5c038dc0d8b11a\transformed\window-1.0.0\AndroidManifest.xml:30:13-37
+105
+106        <receiver
+106-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-4\64210167c87b8e8763909e164cd2dbd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+107            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+107-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-4\64210167c87b8e8763909e164cd2dbd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+108            android:directBootAware="false"
+108-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-4\64210167c87b8e8763909e164cd2dbd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+109            android:enabled="true"
+109-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-4\64210167c87b8e8763909e164cd2dbd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+110            android:exported="true"
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-4\64210167c87b8e8763909e164cd2dbd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+111            android:permission="android.permission.DUMP" >
+111-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-4\64210167c87b8e8763909e164cd2dbd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+112            <intent-filter>
+112-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-4\64210167c87b8e8763909e164cd2dbd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+113                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-4\64210167c87b8e8763909e164cd2dbd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-4\64210167c87b8e8763909e164cd2dbd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+114            </intent-filter>
+115            <intent-filter>
+115-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-4\64210167c87b8e8763909e164cd2dbd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+116                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+116-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-4\64210167c87b8e8763909e164cd2dbd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+116-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-4\64210167c87b8e8763909e164cd2dbd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+117            </intent-filter>
+118            <intent-filter>
+118-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-4\64210167c87b8e8763909e164cd2dbd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+119                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+119-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-4\64210167c87b8e8763909e164cd2dbd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+119-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-4\64210167c87b8e8763909e164cd2dbd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+120            </intent-filter>
+121            <intent-filter>
+121-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-4\64210167c87b8e8763909e164cd2dbd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+122                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+122-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-4\64210167c87b8e8763909e164cd2dbd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+122-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-4\64210167c87b8e8763909e164cd2dbd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+123            </intent-filter>
+124        </receiver>
+125    </application>
+126
+127</manifest>

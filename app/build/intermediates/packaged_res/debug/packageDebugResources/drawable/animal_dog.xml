@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    
+    <!-- Dog body -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M60,40C45,40 35,50 35,65v20c0,8 6,14 14,14h22c8,0 14,-6 14,-14V65C85,50 75,40 60,40z"/>
+    
+    <!-- Dog head -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M60,20C48,20 38,30 38,42s10,22 22,22s22,-10 22,-22S72,20 60,20z"/>
+    
+    <!-- Dog ears -->
+    <path
+        android:fillColor="#6D4C41"
+        android:pathData="M45,25C40,25 36,29 36,34v8c0,5 4,9 9,9s9,-4 9,-9v-8C54,29 50,25 45,25z"/>
+    
+    <path
+        android:fillColor="#6D4C41"
+        android:pathData="M75,25C70,25 66,29 66,34v8c0,5 4,9 9,9s9,-4 9,-9v-8C84,29 80,25 75,25z"/>
+    
+    <!-- Dog nose -->
+    <path
+        android:fillColor="#424242"
+        android:pathData="M60,45m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/>
+    
+    <!-- Dog eyes -->
+    <path
+        android:fillColor="#424242"
+        android:pathData="M52,38m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0"/>
+    
+    <path
+        android:fillColor="#424242"
+        android:pathData="M68,38m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0"/>
+    
+    <!-- Dog tail -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M85,70C90,70 95,65 95,60s-5,-10 -10,-10s-10,5 -10,10S80,70 85,70z"/>
+    
+</vector>
